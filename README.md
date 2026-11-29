@@ -1,9 +1,4 @@
-# ppevend
-proof of concept
+# DIYVendingMachine
+proof of concept of a nn-money veniding machine
 
-Words to use instead of shop
-- Claim
-- Collect
-- Pick Up
-adding branch protection
 
